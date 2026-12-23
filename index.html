@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fishing</title>
+    
+    <!-- JavaScript -->
+    <script src="fishingscript.js" defer> </script>
+</head>
+
+<header>
+  <a href="https://samejane.neocities.org" class=home-bttn>
+    same jane
+  </a>
+</header>
+
+<!-- ---------- Main Page ---------- -->
+
+  <body>    
+  
+    <main>
+  
+    <h1>Fish</h1>
+    
+    <p style="text-align:center">Blub blub blub blub blub! (That's fish for hello)</p>
+    
+    <p style="text-align:center">Click on a fish to learn more about it.</p>
+    
+    <!-- ---------- Ocean Scene ---------- -->
+    <div class="page-layout">
+    <div class="scene-container">
+    
+      <img src="/fishing/ocean.jpg" class="scene-bg">
+    
+      <button
+        class="icon-btn"
+        style="top: 28%; left: 32%;"
+        data-target="info-lionfish"
+        aria-label="Learn about lionfish"
+        >
+        <img 
+          src="/fishing/lionfish-icon.png" 
+          alt="Lionfish"
+          width=30%
+          >
+      </button>
+      
+      <button 
+        class="icon-btn" 
+        style="top: 64%; left: 75%;"
+        data-target="info-mandolphin" 
+        aria-label="Learn about mandolphin"
+        >
+        <img 
+          src="/fishing/mandolphin-icon.png"
+          alt="Mandolphin"
+          width=60%
+          >
+      </button>
+      
+      <button 
+        class="icon-btn" 
+        style="top: 84%; left: 13%;"
+        data-target="info-sea-robin" 
+        aria-label="Learn about sea robin"
+        >
+        <img 
+          src="/fishing/sea-robin-icon.png"
+          alt="Sea robin"
+          width=20%
+          >
+      </button>
+      
+      <button
+        class="icon-btn"
+        style="top: 50%; left: 55%;"
+        data-target="info-humble-blobfish"
+        aria-label="Learn about humble blobfish"
+        >
+        <img 
+          src="/fishing/humble-blobfish-icon.png" 
+          alt="Humble blobfish"
+          width=30%
+          >
+      </button>
+      
+      <button
+        class="icon-btn"
+        style="top: 12%; left: 80%;"
+        data-target="info-ocean-sunfish"
+        aria-label="Learn about ocean sunfish"
+        >
+        <img 
+          src="/fishing/ocean-sunfish-icon.png" 
+          alt="Ocean sunfish"
+          width=80%
+          >
+      </button>
+      
+    </div>
+    
+      <aside class="faq">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>What is the biggest fish?</summary>
+          <p>
+              The biggest fish is the one in your head because you can imagine a fish to be as big as you want for example a fish the size of a house or a planet or a sun (those are bigger than planets)
+          </p>
+        </details>
+        <details>
+            <summary>What do fish eat?</summary>
+            <p>
+                Fish can be vegetarians or carnivores or a little bit of both. 
+                A fish that is big and hungry enough could definitely eat a human but don't worry; it probably won't be you.
+            </p>
+        </details>
+        <details>
+            <summary>Are fish intelligent?</summary>
+            <p>
+                Fish can be very intelligent but I have a better question.
+                Are fish kind?
+                Are fish beautiful on the inside?
+            </p>
+        </details>
+      </aside>
+      
+    </div>
+    
+    <!-- ---------- Expanded Info ---------- -->
+    <template id="info-lionfish">
+      <h2>My favorite fish</h2>
+      <img 
+        class="inline-right"
+        src="/fishing/lionfish.jpg" 
+        alt="A lionfish" 
+        width="45%"
+        >
+        <p class="indent">
+            My favorite fish is the lionfish, AKA the pterois volitans. Contrary to its name, it's not the king of the jungle and it doesn't sing hakuna matata; it just has a mane made up of venomous spines. This makes them easy to imitate; I do a wicked lionfish impression if I do say so myself.
+        </p>
+        <p class="indent">
+            These funky fish are native to the Indian Ocean and western Pacific Ocean. They like to live in reefs and are territorial. They are invasive in the Caribbean, so if you see one around there, kill it. RIP but apparently they're edible.
+        </p>
+        <p class="indent">
+            Lionfish feed in the morning on small fish, invertebrates (stuff without spines) and mollusks. They blow jets of water at their prey to confuse them, then swallow them whole. Yum!
+          </p>
+        <p class="indent">
+            Lionfish are preyed on by eels, barracuda, groupers, and sharks. Their venomous spines help protect them by causing instant pain and swelling to anything they sting but it's not effective on everything.
+          </p>
+    </template>
+    
+    <template id="info-mandolphin">
+      <h2>What's in a name?</h2>
+      <img 
+        class="inline-right"
+        src="/fishing/mandolphin.jpeg" 
+        alt="The elusive mandolphin" 
+        width="33%"
+        >
+      <p class="indent">
+            This is the mandolphin, a rare fish that is neither man nor dolphin.
+            The scientist who named it may have been high or dumb.
+            The mandolphin pictured is named Michael, and is the only documented creature of its kind.
+            Little is known about the mandolphin except that it is spotted around coral reefs and is around six inches in height.
+      </p>
+    </template>
+    
+    <template id="info-sea-robin">
+      <h2>A fish with legs???</h2>
+        <img 
+          src="/fishing/sea-robin.jpeg" 
+          alt="A sea robin" 
+          width="100%">
+        <p class="indent">
+            This fish has six legs! Greedy bastard. Most fish don't even have one.
+            This is the sea robin, a bottom dwelling fish that lives in brackish waters.
+            It's also called a "spiny red gurnard" but I think sea robin is catchier, like Batman and Robin.
+        </p>
+        <p class="indent">
+            The sea robin is around 30 centimeters in length.
+            According to Wikipedia, it has an "unusually solid skull". Sounds to me like a polite way to say "thick-headed". 
+            It uses its legs to walk around and dig for crustaceans or mollusks that it eats.
+            Though it has many legs, it has no feet so it can't wear shoes.
+            I suppose a dedicated enough party could design shoes for their tiny, feetless legs, but I doubt there's a market for that.
+            Sea robins contribute very little to the GDP. Imagine that! Six legs and no wallet!
+        </p>
+    </template>
+    
+    <template id="info-humble-blobfish">
+      <h2>Humble blobfish</h2>
+      <img 
+        class="inline-right"
+        src="/fishing/humble-blobfish-icon.png" 
+        alt="A humble blobfish" 
+        width="33%"
+        >
+      <p class="indent">
+            A relative of the blobfish and the mandolphin, the humble blobfish is a large bottomfeeder found in the Pacific Ocean.
+            It is born in the deep sea but lives most of its life in medium to shallow waters, where the lack of pressure gives it its distinctive blobby features.
+            Humble blobfish have been observed lingering near discarded liquor bottles; the reason is unknown.
+      </p>
+    </template>
+    
+    <template id="info-ocean-sunfish">
+      <h2>Ocean sunfish</h2>
+      <img 
+        src="/fishing/ocean-sunfish.jpg" 
+        alt="An ocean sunfish" 
+        width="100%"
+        >
+      <p class="indent">
+            The mola mola, or ocean sunfish, weighs 247-2,000 kg in adulthood and measures up to 430 cm from fin to fin. That is over 6 million times larger than it is in its newly-hatched form (pictured below).
+      </p>
+      <img
+        class="inline-left"
+        src="/fishing/baby-sunfish.png"
+        alt="A baby ocean sunfish"
+        width="30%"
+        >
+      <p class="indent">
+            It is called the sunfish because it likes to float on the surface of the water to bathe in the sun.
+            However, most of its time is spent actively hunting at various depths, eating things like small fish, squid, mollusks, and crustaceans.
+            A sunfish's top speed is 2 mph, so how it can manage to catch anything is beyond me.
+            Sunfish can produce up to 300 million eggs at one time, more that any other vertebrate.
+      </p>
+    </template>
+    
+    <!-- Lightbox Modal -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      aria-hidden="true"
+      >
+      <div class="lightbox-content">
+        <div id="lightbox-body"> </div>
+      </div>
+    </div>
+    
+    </main>
+
+  </body>
+  <link href="/fishingstyle.css" rel="stylesheet" type="text/css" media="all">
+</html>
