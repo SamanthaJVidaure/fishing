@@ -1,0 +1,211 @@
+/* Main */
+header{
+  background-color: #021326;
+  color: white;
+  text-align: left;
+  margin: 0;
+  padding: 10px;
+}
+.home-bttn{
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+.home-bttn:hover{
+  color: rgb(13, 173, 222);  
+}
+main{
+  padding: 10px 10px 20px 10px;
+}
+body {
+  background-color: #90e7e8;
+  color: #021326;
+  font-family: Verdana;
+  margin: 0;
+  padding: 0;
+}
+body.no-scroll {
+  overflow: hidden;
+}
+h1{
+  text-align: center;
+}
+.indent{
+  text-indent: 2em; 
+  margin-top: 0;
+  margin-bottom: 0em;
+}
+img{
+  border-radius: 8px;
+}
+img.inline-right{
+  float: right;
+  margin: 0px 0px 10px 10px;
+}
+img.inline-left{
+  float: left;
+  margin: 0px 10px 10px 0px;
+}
+/* FAQ ------------------------------------------------------ */
+.faq {
+  flex: 1 1 200px;          /* Stays 260px beside the scene, or expands full-width when wrapped */
+  max-width: 100%;
+  box-sizing: border-box;
+  width: 20%;
+  flex-shrink: 0;
+  background: #f5edc2;
+  padding: 10px;
+  border-radius: 8px;
+}
+.faq h2{
+  font-size: medium;
+  margin-top: 0;  
+}
+.faq summary{
+  margin-bottom: 0.5em;  
+}
+.faq p{
+  margin-left: 5%; 
+  border-left: dotted; 
+  padding-left: 10px;
+}
+
+/* Scene ---------------------------------------------------- */
+.page-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.scene-container {
+  position: relative;
+  flex: 4 1 500px;
+  display: block; /* Shrinks container tightly around the image */
+  margin: 0 auto;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.scene-bg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Icons ----------------------------------------------------- */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index:10;
+  transition: all 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+  filter: drop-shadow(0 2px 4px #021e36);
+}
+
+.icon-btn img {
+  object-fit: contain;
+  display: block;
+}
+
+/* Lightbox -------------------------------------------------- */
+/* Lightbox backdrop */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgb(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+  z-index: 1000;
+}
+
+.lightbox.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal card */
+.lightbox-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #f2edc2;
+  border-radius: 12px;
+  max-width: 550px;
+  width: 90%;
+  max-height: 85vh;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+#lightbox-body {
+  flex: 1;
+  min-height: 0;
+  padding: 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Header, image, and paragraphs inside the lightbox */
+#lightbox-body h2 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  color: black;
+}
+
+#lightbox-body p {
+  margin: 0 0 12px;
+  color: black;
+  line-height: 1.6;
+  text-align: left;
+}
+
+#lightbox-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* Scrollbar */
+/* Standard CSS (Firefox & modern Chrome/Edge) */
+#lightbox-body {
+  scrollbar-width: thin;
+  scrollbar-color: #b8a67e transparent; /* thumb color | track color */
+}
+
+/* WebKit Browsers (Chrome, Safari, Edge) */
+#lightbox-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+#lightbox-body::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 0 12px 12px 0;
+}
+
+#lightbox-body::-webkit-scrollbar-thumb {
+  background-color: #b8a67e; /* Warm tan/brown draggable bar */
+  border-radius: 10px;
+  border: 2px solid #e6d8b5; /* Creates a neat padded gap around the thumb */
+}
+
+#lightbox-body::-webkit-scrollbar-thumb:hover {
+  background-color: #96835c; /* Darkens slightly when hovered */
+}
